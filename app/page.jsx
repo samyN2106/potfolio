@@ -16,12 +16,12 @@ export default function Home() {
     <>
   <header className="mb-[50px]">
     <div className="flex min-[800px]:items-center max-[800px]:flex-col max-[800px]:flex-col-reverse gap-5">
-      <div className={`w-[78%] ${theme==="claire" ? "text-[#737373]" : "text-[#9d9d9d]"}`}>
+      <div className={`min-[800px]:w-[70%] ${theme==="claire" ? "text-[#737373]" : "text-[#9d9d9d]"}`}>
         <h1 className={`text-5xl font-bold mb-5 ${theme==="claire" ? "text-[#171717]" : "text-white"}`}>Salut, je suis Samuel NAYO</h1>
         <p className="text-[19px]">Développeur Web Full Stack, Je conçois et développe des applications et des sites web modernes, performants et adaptés aux besoins des entreprises.</p>
       </div>
-      <div className="w-[22%] relative">
-        <Image style={{aspectRatio: "1 / 1"}} className="rounded-[50%] border border-4 border-white shadow-[0px_0px_5px_0px_gray] w-full" src={imgProfil} width={200}   alt="image-profil"/>
+      <div className="min-[800px]:w-[30%]   relative shrink-0 ">
+        <Image className="rounded-[50%] shrink-0  border border-4 border-white shadow-[0px_0px_5px_0px_gray] w-[180px] h-[190px]" src={imgProfil}    alt="image-profil"/>
       </div>
     </div>
   </header>
@@ -45,7 +45,7 @@ export default function Home() {
 
         <div className="flex items-center justify-between text-[14px] cursor-pointer">
           <div className=" flex items-center gap-4">
-              <div className="border border-4 border-white shadow-[0px_0px_5px_0px_gray]">
+              <div className=" border border-4 border-white shadow-[0px_0px_5px_0px_gray]">
                 <Image className=" border border-4 border-white" src={logoSarci} width={90}  alt="image-profil"/>
               </div>
 
@@ -70,8 +70,8 @@ export default function Home() {
         <div className="flex flex-col gap-4">
             <div className="flex items-center justify-between text-[14px]">
               <div className=" flex items-center gap-4">
-                  <div className="border border-4 rounded-[50%] border-white shadow-[0px_0px_5px_0px_gray]">
-                    <Image className=" border border-4 rounded-[50%] border-white" src={logoEdheg} width={40}  alt="image-profil"/>
+                  <div className="shrink-0 border border-4 rounded-[50%] border-white shadow-[0px_0px_5px_0px_gray]">
+                    <Image className="border border-4 rounded-[50%] border-white" src={logoEdheg} width={40}  alt="image-profil"/>
                   </div>
                     <div>
                       <h5 className={`${theme==="claire" ? "text-[#171717]" : "text-white"}`}>Brevet de Technicien Superieur (BTS) Informatique Developpeur d'Applications</h5>
@@ -86,8 +86,8 @@ export default function Home() {
 
             <div className="flex items-center justify-between text-[14px]">
               <div className=" flex items-center gap-4">
-                  <div className="border border-4 rounded-[50%] border-white shadow-[0px_0px_5px_0px_gray]">
-                    <Image className=" border border-4 rounded-[50%] border-white" src={logoLca} width={40}  alt="image-profil"/>
+                  <div className="shrink-0 border border-4 rounded-[50%] border-white shadow-[0px_0px_5px_0px_gray]">
+                    <Image className="border border-4 rounded-[50%] border-white" src={logoLca} width={40}  alt="image-profil"/>
                   </div>
                     <div>
                       <h5 className={`${theme==="claire" ? "text-[#171717]" : "text-white"}`}>Baccalauréat serie D</h5>
